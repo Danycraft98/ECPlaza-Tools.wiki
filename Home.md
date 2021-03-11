@@ -8,7 +8,7 @@ This wiki is the main source of documentation for developers working with (or co
 
 # Quick navigation
 
-<table>
+<table class='table table-hover'>
 <tr>
     <th>About ECPlaza Tools</th>
     <th>Project & Community</th>
