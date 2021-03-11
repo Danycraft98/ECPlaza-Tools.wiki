@@ -1,5 +1,9 @@
 Welcome to the ECPlaza Tools wiki - Web application developed with Django and Heroku!
 
+Our Site List:
+* [ECKorea E-Commerce](http://www.eckorea.net/): ?
+* [ECPlaza Tools](https://ecplaza-tools.herokuapp.com/): Demo Site for this Github
+
 This wiki is the main source of documentation for developers working with (or contributing to) the ECPlaza Tools project. If this is your first time hearing about this project, we recommend starting with the README file.
 
 # Quick navigation
@@ -10,6 +14,12 @@ This wiki is the main source of documentation for developers working with (or co
     <th>Project & Community</th>
     <th>Setup Guide</th>
     <th>Technical Documentation</th>
+</tr>
+<tr style='text-align: center;'>
+    <td><img src='https://github.com/snowplow/snowplow/wiki/images/help.png'  alt='Help Image'/></td>
+    <td><img src='https://github.com/snowplow/snowplow/wiki/images/users.png'  alt='Help Image'/></td>
+    <td><img src='https://github.com/snowplow/snowplow/wiki/images/tools.png'  alt='Help Image'/></td>
+    <td><img src='https://github.com/snowplow/snowplow/wiki/images/database.png'  alt='Help Image'/></td>
 </tr>
 <tr>
     <td><a href='#'>About ECPlaza Tools</a></td>
@@ -24,8 +34,6 @@ This wiki is the main source of documentation for developers working with (or co
     <td>Detailed technical documentation on Snowplow and its six sub-systems</td>
 </tr>
 </table>
-
-Please check out [ECKorea E-Commerce](http://www.eckorea.net/) which is our main site.
 
 # Questions or need help?
 
