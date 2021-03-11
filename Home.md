@@ -48,7 +48,7 @@
     <div class="col-12">
         <h1>Questions or need help?</h1>
         <div>
-            Check out our [Issues](https://github.com/Danycraft98/ecplaza-tools/issues) page for different ways of getting in touch.
+            Check out our <a href='https://github.com/Danycraft98/ecplaza-tools/issues'>Issues</a> page for different ways of getting in touch.
         </div>
     </div>
 </div>
